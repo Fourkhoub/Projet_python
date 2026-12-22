@@ -27,7 +27,7 @@ Le modèle se trompe en moyenne de 43 000 $ sur la valeur médiane d'un quartier
 ## Structure du dépôt
 
 ```
-projet_python_avancee/
+Projet_python/
 ├── app/
 │   ├── app.py                  # application Streamlit
 │   └── ratios.py               # calcul des ratios, utilisé par le pipeline
