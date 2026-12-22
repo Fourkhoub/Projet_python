@@ -42,8 +42,8 @@ Projet_python/
 │   ├── 02_Preprocessing.ipynb
 │   ├── 03_Model.ipynb
 │   └── 04_explicabilite.ipynb
-├── report.pdf
-├── presentation.pptx
+├── Rapport_Python.pdf
+├── presentation_python.pptx
 ├── requirements.txt
 └── README.md
 ```
