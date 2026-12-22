@@ -53,7 +53,7 @@ projet_python_avancee/
 Python 3.10 ou plus récent est nécessaire.
 
 ```bash
-git clone <URL_DU_DEPOT>
+git clone https://github.com/Fourkhoub/Projet_python
 cd projet_python_avancee
 python -m venv venv
 ```
