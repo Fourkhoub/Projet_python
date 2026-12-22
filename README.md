@@ -112,7 +112,7 @@ L'application charge le pipeline enregistré et ne réentraîne jamais le modèl
 
 ## Vidéo de démonstration
 
-<LIEN_DE_LA_VIDEO>
+https://youtu.be/Q52xnek5zP4
 
 ## Équipe
 
